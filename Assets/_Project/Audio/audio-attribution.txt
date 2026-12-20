@@ -1,0 +1,75 @@
+movingplat.mp3 was made locally
+
+track1
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100291
+Licensed under Creative Commons: By Attribution 4.0 License
+The track has been altered to be loopable
+
+track2
+"Center Ring"
+Music by Eric Matyas
+www.soundimage.org
+https://soundimage.org/chiptunes-2/
+
+track3
+"Special Day"
+Music by Eric Matyas
+www.soundimage.org
+https://soundimage.org/positive-upbeat/
+
+
+The below audios are licensed under the Pixabay Content License
+
+player-jump
+https://pixabay.com/sound-effects/film-special-effects-jumplanding-398256/
+
+player-death
+https://pixabay.com/sound-effects/film-special-effects-cartoon-slide-whistle-down-1-176647/
+
+player-hit
+https://pixabay.com/sound-effects/musical-kick-bright-medium-504170/
+
+clown-step
+https://pixabay.com/sound-effects/film-special-effects-baby-squeak-toy-2-183912/
+
+thrower-alert
+https://pixabay.com/sound-effects/city-clown-horn-44595/
+
+thrower-ballbounce
+https://pixabay.com/sound-effects/film-special-effects-bounce-357067/
+
+swallower-alert
+https://pixabay.com/sound-effects/film-special-effects-sword-unsheathe-1-143938/
+
+projectile-throw
+https://pixabay.com/sound-effects/film-special-effects-bamboo-whoosh-429156/
+
+punch
+https://pixabay.com/sound-effects/film-special-effects-punch-04-383965/
+
+droptower-creak
+https://pixabay.com/sound-effects/abandoned-facility-creaking-463197/
+
+droptower-crush
+https://pixabay.com/sound-effects/film-special-effects-sound-effect-car-crash-394903/
+
+bell.mp3
+https://pixabay.com/sound-effects/film-special-effects-bell-98033/
+
+wheel-platform
+https://pixabay.com/sound-effects/technology-slow-mouse-wheel-movement-204710/
+
+swallower-reload
+https://pixabay.com/sound-effects/film-special-effects-balloon-17894/
+
+swallower-step1
+https://pixabay.com/sound-effects/film-special-effects-balloon-rubbing-foley-1-184045/
+
+swallower-step2
+https://pixabay.com/sound-effects/film-special-effects-balloon-rubbing-foley-2-184046/
+
+swallower-throw
+https://pixabay.com/sound-effects/film-special-effects-balloon-107149/
+
+level-complete
+https://pixabay.com/sound-effects/film-special-effects-level-complete-143022/
