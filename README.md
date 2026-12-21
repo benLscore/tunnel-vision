@@ -4,7 +4,10 @@ Tunnel Vision is a 2D platformer demo made in Unity. It was made by four student
 
 ## Play
 
-The game is available to play online on my portfolio, and a copy of the game is available as a release on the GitHub page.
+The game is available to play online here: https://benjaminscore.co.uk/portfolio/tunnel-vision/play/
+
+You can also find a web build of the game on the GitHub page: https://github.com/benLscore/tunnel-vision/releases
+Note that index.html cannot be opened directly to play the game: it will need to be served via a web server. Two options are to use the Live Server extension in VSCode, or use a Python HTTP server.
 
 ## Installation
 
@@ -18,26 +21,44 @@ To install the Unity project:
 ## Credits
 
 Kenney assets were used for the UI and UI sounds
+
 https://kenney.nl/assets/ui-pack
+
 https://kenney.nl/assets/interface-sounds
 
+
 track1.mp3
+
 Music by Kevin MacLeod
+
 https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100291
+
 Licensed under Creative Commons: By Attribution 4.0 License
+
 The track has been altered to be loopable
 
+
 track2.mp3
+
 "Center Ring_Looping"
+
 Music by Eric Matyas
+
 www.soundimage.org
+
 https://soundimage.org/chiptunes-2/
 
+
 track3.mp3
+
 "Special Day"
+
 Music by Eric Matyas
+
 www.soundimage.org
+
 https://soundimage.org/positive-upbeat/
+
 
 The following audio clips are licensed under the Pixabay content license:
 
