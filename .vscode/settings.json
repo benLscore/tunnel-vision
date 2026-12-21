@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "tunnel-vision-web.slnx"
+    "dotnet.defaultSolution": "tunnel-vision.slnx"
 }
